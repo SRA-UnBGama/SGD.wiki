@@ -148,3 +148,13 @@ if distance > 99
 else
   # NOTHING TO DO.
 ```
+
+## Statements
+### A Statement by Line
+Only a variable declaration is allowed per line.
+
+```ruby
+year = 2010
+month = 3
+day = 27
+```
