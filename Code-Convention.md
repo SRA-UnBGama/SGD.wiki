@@ -128,3 +128,23 @@ Follows a example:
 ```ruby
 distance = 100 # In meters.
 ```
+
+### Documentation Comments
+Ruby has natively RDoc, a tool that generates documentation from the source code through the comments written on it, just as the JavaDoc. For a single code format type to be used following the instructions for the formatting and use of RDoc.
+
+### Comments Commons (Tags)
+Some comments are quite common during encoding and therefore will be treated as markup.
+
+The following table sets forth the comments considered as markings:
+
+Tags              | Description
+------------------|------
+NOTHING TO DO     | Should be used when the scope of an instruction does not have any effect. Typically used when a default statement, as else, has no effect.
+EMPTY CONSTRUCTOR | Used to alert the constructor is empty and must remain empty.
+
+```ruby
+if distance > 99
+  # WRITE INSTRUCTIONS HERE.
+else
+  # NOTHING TO DO.
+```
