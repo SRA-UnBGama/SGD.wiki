@@ -145,6 +145,7 @@ EMPTY CONSTRUCTOR | Used to alert the constructor is empty and must remain empty
 ```ruby
 if distance > 99
   # WRITE INSTRUCTIONS HERE.
+
 else
   # NOTHING TO DO.
 ```
@@ -158,3 +159,69 @@ year = 2010
 month = 3
 day = 27
 ```
+
+### Initialization
+All variables must be initialized when they are declared.
+
+### Declaration of Classes
+In the class declaration follow the simple guidelines below:
+* Avoid using class variables (using `@@` in the declaration of variables). This leads to bad behavior in the class hierarchy.
+* Indenting methods `public`, `protected` and `private` as well as the definitions of these methods, as in the example below.
+
+```ruby
+def start_stack()
+  # WRITE INSTRUCTIONS HERE.
+end
+
+def clear_stack( argument_1 )
+  # WRITE INSTRUCTIONS HERE.
+end
+
+private
+
+def add_element( argument_1 )
+  # WRITE INSTRUCTIONS HERE.
+end
+```
+
+* In the statement of singleton methods use the self.some_method format. This makes the toughest method refactorings. As in the example below:
+
+```ruby
+def self.clear_stack( argument_1 )
+  # WRITE INSTRUCTIONS HERE.
+end
+```
+
+### Declaration of Methods
+In the declaration of methods follow basic instructions below:
+* Do not use parentheses to show an empty parameter list.
+* If there are parameters to be passed to the method highlights the list using parentheses. Keep no blank spaces to the parameter list and the name
+method.
+* The methods must be separated by a blank line.
+* Do not use the word return to show the output of the method.
+
+## Instructions and Structures
+### Simple instructions
+Each line should contain at most one statement.
+
+### Compound Instructions
+Compound instructions are statements that contains a list of instructions. These must be contained in a block `def - end`, properly indented, with an indentation retreat into the block.
+
+### Return Instructions
+The return of a method should always be a variable, except that there is a good reason to the contrary.
+
+### Structure If and Else
+Statements `If - Else` must meet the following formats:
+
+```ruby
+if variable > 100
+  # WRITE INSTRUCTIONS HERE.
+else
+  # NOTHING TO DO
+end
+```
+
+It should be remembered that an instruction If using the default behavior, Else, is required.
+
+### Structure For and Each
+One should avoid using `For` structures. Instead, use the `Each` method. For The structure is allowed when it is known what really should be done or when there is no use `Each` method.
