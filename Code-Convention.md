@@ -13,19 +13,19 @@ This document contains rules and good programming practices in different types o
 
 ***
 # PART ONE: RUBY SOURCE FILES
-## Indetation
-### Line Length
+## 1. Indetation
+### 1.1 Line Length
 Lines should not exceed **80 characters**, as above that the lines go untreated for many terminals and tools.
 
-### Indentation Size
+### 1.2 Indentation Size
 The indentation must consist of only **2 spaces**. Do not use TABS rather than spaces.
 
-### Wrapping Lines
+### 1.3 Wrapping Lines
 When an expression does not fit on a single line should break it, according with the following general principles:
 * Break after some point.
 * Break after the operator.
 
-### Chaining Multilines
+### 1.4 Chaining Multilines
 When a method call extends above the limit of characters in a line it is necessary to break the call over a line. Use the option of breaking proposal below.
 
 ```ruby
@@ -33,7 +33,7 @@ array.size.magnitude
   .zero?
 ```
 
-### Parameters of alignment in the Method Definition
+### 1.5 Parameters of alignment in the Method Definition
 When you define a method the parameter list may exceed the limit of characters in a line. If so, follow the example below for how to do.
 
 ```ruby
@@ -42,7 +42,7 @@ def clear_stack( argument_1, argument_2, argument_3 )
 end
 ```
 
-### Parameters of alignment in the Method Call
+### 1.6 Parameters of alignment in the Method Call
 It should align the parameters of a method call where they spread more than one line.
 For this, use the example below:
 
@@ -53,7 +53,7 @@ clear_stack( argument_1,
              argument_4 )
 ```
 
-### Array Element Alignment
+### 1.7 Array Element Alignment
 For when using Array literals use the following rule
 
 ```ruby
@@ -65,13 +65,13 @@ array = [
 
 The same rule applies when a numeric array exceeds the character limit of a line.
 
-## Comments
-### Implementation Comments
+## 2. Comments
+### 2.1 Implementation Comments
 Implementation comments should be used to give details about a given row or block of statements that are more easily on the understanding that particular part of the implementation. It is important to note that implementation comments should not explain what is happening in that code snippet, as this should already be done by the practice of self-explanatory code. Implementation comments are used as the sole means of detailing pass them is by words, as the unit of measurement of an item of data, or the reason for the implementation to be one way and not another.
 
 All comments must start with a capital letter and end with a period.
 
-#### Comments on Block
+#### 2.1.1 Comments on Block
 Block comments are used when it is not possible to say what is necessary on a single line. Are used to provide descriptions of data structures and algorithms.
 
 * Block comments may be used within methods.
@@ -86,7 +86,7 @@ Example below show a implementation block comment.
 #
 ```
 
-#### Keywords Block Comments
+#### 2.1.2 Keywords Block Comments
 Some Block comments are quite common, because they have a specific goal. To make it clear this objective is used a keyword to get attention. The keywords are accepted:
 
 Keyword | Description
@@ -109,7 +109,7 @@ The keywords should be used as follows:
 #
 ```
 
-#### Line Comments
+#### 2.1.3 Line Comments
 Short comments can appear on a single line indented to the level of the following code. If a comment can not be written in a single line, it should follow the block comment format.
 
 A comment from a single line must be preceded by a blank line.
@@ -120,7 +120,7 @@ Below is a sample implementation of a single line comment.
 # This is a line comment.
 ```
 
-#### Comment End of Line
+#### 2.1.4 Comment End of Line
 Should be used for short comments on details in a row, as comment the unit of measurement of a given variable.
 
 Follows a example:
@@ -129,10 +129,10 @@ Follows a example:
 distance = 100 # In meters.
 ```
 
-### Documentation Comments
+### 2.2 Documentation Comments
 Ruby has natively RDoc, a tool that generates documentation from the source code through the comments written on it, just as the JavaDoc. For a single code format type to be used following the instructions for the formatting and use of RDoc.
 
-### Comments Commons (Tags)
+### 2.3 Comments Commons (Tags)
 Some comments are quite common during encoding and therefore will be treated as markup.
 
 The following table sets forth the comments considered as markings:
@@ -150,8 +150,8 @@ else
   # NOTHING TO DO.
 ```
 
-## Statements
-### A Statement by Line
+## 3. Statements
+### 3.1 A Statement by Line
 Only a variable declaration is allowed per line.
 
 ```ruby
@@ -160,10 +160,10 @@ month = 3
 day = 27
 ```
 
-### Initialization
+### 3.2 Initialization
 All variables must be initialized when they are declared.
 
-### Declaration of Classes
+### 3.3 Declaration of Classes
 In the class declaration follow the simple guidelines below:
 * Avoid using class variables (using `@@` in the declaration of variables). This leads to bad behavior in the class hierarchy.
 * Indenting methods `public`, `protected` and `private` as well as the definitions of these methods, as in the example below.
@@ -192,7 +192,7 @@ def self.clear_stack( argument_1 )
 end
 ```
 
-### Declaration of Methods
+### 3.4 Declaration of Methods
 In the declaration of methods follow basic instructions below:
 * Do not use parentheses to show an empty parameter list.
 * If there are parameters to be passed to the method highlights the list using parentheses. Keep no blank spaces to the parameter list and the name
@@ -200,17 +200,17 @@ method.
 * The methods must be separated by a blank line.
 * Do not use the word return to show the output of the method.
 
-## Instructions and Structures
-### Simple instructions
+## 4. Instructions and Structures
+### 4.1 Simple instructions
 Each line should contain at most one statement.
 
-### Compound Instructions
+### 4.2 Compound Instructions
 Compound instructions are statements that contains a list of instructions. These must be contained in a block `def - end`, properly indented, with an indentation retreat into the block.
 
-### Return Instructions
+### 4.3 Return Instructions
 The return of a method should always be a variable, except that there is a good reason to the contrary.
 
-### Structure If and Else
+### 4.4 If and Else Structure
 Statements `If - Else` must meet the following formats:
 
 ```ruby
@@ -223,5 +223,122 @@ end
 
 It should be remembered that an instruction If using the default behavior, Else, is required.
 
-### Structure For and Each
+### 4.5 For and Each Structure
 One should avoid using `For` structures. Instead, use the `Each` method. For The structure is allowed when it is known what really should be done or when there is no use `Each` method.
+
+`For` statements must meet the following formats:
+
+```ruby
+for element in
+  # WRITE INSTRUCTIONS HERE.
+end
+```
+
+`Each` statements should follow the following format:
+
+```ruby
+array.each do | variable|
+  # WRITE INSTRUCTIONS HERE.
+end
+```
+
+### 4.6 While Structure
+`While` statements must meet the following formats:
+
+```ruby
+while count < 100
+  # WRITE INSTRUCTIONS HERE.
+end
+```
+
+### Until structure
+`Until` statements must meet the following formats:
+
+```ruby
+until count < 100 do
+  # WRITE INSTRUCTIONS HERE.
+end
+```
+
+### 4.7 Case Structure
+`Case` statements must meet the following formats:
+
+```ruby
+case song.name
+when "Metal Contra as Nuvens"
+  # WRITE INSTRUCTIONS HERE.
+when "A Ordem dos Templários"
+  # WRITE INSTRUCTIONS HERE.
+when "A Montanha Mágica"
+  # WRITE INSTRUCTIONS HERE.
+else
+  # WRITE INSTRUCTIONS HERE.
+end
+```
+
+```ruby
+kind = case year
+       when 1850..1889 then "Blues"
+       when 1890..1909 then "Ragtime"
+       when 1910..1929 then "New Orleans Jazz"
+       when 1930..1939 then "Swing"
+       when 1940..1950 then "Bebop"
+       else "Jazz"
+       end
+```
+
+### 4.8 Begin - Rescue - Ensure Structure
+`Begin` statements must meet the following formats:
+
+```ruby
+begin
+  # WRITE INSTRUCTIONS HERE.
+rescue OneTypeOfException
+  # WRITE INSTRUCTIONS HERE.
+rescue AnotherTypeOfException
+  # WRITE INSTRUCTIONS HERE.
+else
+  # WRITE INSTRUCTIONS HERE.
+  #   Other type of Exception.
+  #
+ensure
+  # Always will be executed.
+end
+```
+
+## 5. White Spaces
+### 5.1 Blank Lines
+Two blank lines should always be used in the following circumstances:
+* Between sections of a file.
+* Between class definitions and modules.
+
+A blank line should always be used in the following circumstances:
+* Among methods.
+* Among Before a block comment or a comment of a single line.
+* At the end of every file.
+* To separate logical blocks within methods.
+
+### 5.2 White Spaces
+#### 5.2.1 In Statements
+In any instruction that makes use of multiple fields separated by commas, put a blank space after the comma.
+
+```ruby
+def clear_stack( arg_1, arg_2, arg_3, )
+  # WRITE INSTRUCTIONS HERE.
+end
+```
+
+In any declaration of method or variable that makes use of parentheses, put a blank space separating the internal contents of the parentheses itself.
+
+```ruby
+def add_element( arg_1 )
+  # WRITE INSTRUCTIONS HERE.
+end
+```
+
+#### 5.2.2 In Expressions
+In any statement that I make use of binary operators, put a blank space on both sides of the binary operator.
+
+When calling methods, put a blank after opening parentheses and before closing it.
+
+The use of parentheses in expressions, put a blank after opening parentheses and before closing it.
