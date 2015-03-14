@@ -4,6 +4,7 @@
 * [Part One: Ruby Source Files][part one]
 * 1. [Indentation][indentation]
 * 2. [Comments][comments]
+* 2.2 [Documentation Comments][documentation comments]
 * 3. [Statements][statements]
 * 4. [Instructions and Structures][instructions and structures]
 * 5. [White Spaces][white spaces]
@@ -12,7 +13,7 @@
 * 2. [Indentation and White Spaces][indentation and white spaces]
 * 3. [Comments][comments]
 
-
+***
 # Introduction
 Code conventions are important to programmers for many reasons:
 * Eighty percent of the costs during the lifetime of the software is spent maintenance.
@@ -86,7 +87,7 @@ Implementation comments should be used to give details about a given row or bloc
 
 All comments must start with a capital letter and end with a period.
 
-#### 2.1.1 Comments on Block
+#### 2.1.1 Block Comments
 Block comments are used when it is not possible to say what is necessary on a single line. Are used to provide descriptions of data structures and algorithms.
 
 * Block comments may be used within methods.
@@ -146,6 +147,228 @@ distance = 100 # In meters.
 
 ### 2.2 Documentation Comments
 Ruby has natively RDoc, a tool that generates documentation from the source code through the comments written on it, just as the JavaDoc. For a single code format type to be used following the instructions for the formatting and use of RDoc.
+
+#### 2.2.1 How to Use
+
+To make use of RDoc is only necessary to make a comment above the class or method that you are documenting. Below is some markings that should be adopted as the standard for the formatting of the documentation comment.
+
+At the end of every documentation comment use a blank line in comment format.
+
+#### 2.2.2 Titles
+Titles can be written with `=` and can have various levels.
+
+```ruby
+# = Introduction
+#
+# Commander is a simple class that wraps some shell commands into a pretty DSL.
+#
+# = Basics
+#
+# Here's what you need to know before starting.
+#
+# == Installation
+#
+# To install Commander, just run "sudo gem install commander".
+#
+class Commander
+end
+```
+
+#### 2.2.3 Text styles
+The text can have several tags like bold, italics and code texts. Below is the dialing.
+
+* To mark text as bold, use the dial with * TEXT * asterisks.
+* To mark a text as italics, use the dial to underscore _TEXTO_.
+* To mark a text as code, use the dial to underscore + TEXT +.
+
+```ruby
+# *Remember* to install the Commander library before trying to require
+# it on your code.
+#
+class Commander
+end
+
+# To use Commander you have to _require_ the library first.
+#
+class Commander
+end
+
+# To install Commander, just run +sudo gem install commander+.
+#
+class Commander
+end
+```
+
+#### 2.2.4 Lists
+You can create ordered lists.
+
+```ruby
+# In order to use Commander you have to:
+#
+# 1. Install it
+# 2. Require it on your code
+# 3. Instantiate the Commander class
+#
+class Commander
+end
+```
+
+You can also create unordered lists.
+
+```ruby
+# Commander's features:
+#
+# - List files and directories
+# - Create directories
+# - Copy files
+#
+class Commander
+end
+```
+
+To create lists with labels, use the format label :: value. Remember to indent the values as shown.
+
+```ruby
+# = Commander
+#
+# Author:: Nando Vieira
+# E-mail:: nando@simplesideias.com.br
+# URL::    http://simplesideias.com.br
+#
+class Commander
+end
+```
+
+#### 2.2.5 Hyperlinks
+Class names, source files, method names or characters preceded by hash are automatically linked.
+
+```ruby
+# The Commander library has some nice methods like Commander#watch.
+#
+class Commander
+  def watch
+  end
+
+  #See #watch
+  #
+  def spy
+  end
+end
+```
+
+Links starting with `http:`, `ftp:` `mailto:` `www` and are automatically recognized.
+
+```ruby
+# To know more about ActiveSupport, go to http://as.rubyonrails.com
+#
+class Commander
+end
+```
+
+You can also define links using the label format [link], as in the example below.
+
+```ruby
+# See ActiveSupport[http://as.rubyonrails.com] documentation.
+#
+class Commander
+end
+```
+
+#### 2.2.6 Separators
+To separate text blocks, use three or more sequential hyphens.
+
+```ruby
+# This is the first part
+#
+# ---
+#
+# This is the second part
+#
+class Commander
+end
+```
+
+#### 2.2.7 Code Blocks
+To create blocks of code, Indent the code with two spaces from the beginning of the comment.
+
+```ruby
+# To install Commander, run:
+#
+#  sudo gem update --system
+#  gem sources -a http://example.com/rubygems
+#  sudo gem install commander
+#
+# Then you're good to go!
+#
+class Commander
+end
+```
+
+#### 2.2.8 Sections
+To create a section, you must use the format: section: TITLE.
+
+```ruby
+# :section: Introduction
+# Lorem ipsum dolor sit amet, consectetur adipisicing elit,
+# sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+# Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
+# nisi ut aliquip ex ea commodo consequat.
+# :section: Install
+# Duis aute irure dolor in reprehenderit in voluptate velit esse
+# cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+# cupidatat non proident, sunt in culpa qui officia deserunt mollit
+# anim id est laborum.
+#
+```
+
+#### 2.2.9 Internal Comments
+Every time the RDoc is a comment like # -, following passage does not appear in the documentation. To make comments to be regenerated, use # ++ or add a line break.
+
+```ruby
+# The Commander class allows you to execute shell commands by using
+# a pretty nice DSL.
+#
+#--
+# HISTORY
+# [2010-01-08] Created first release
+
+#--
+# TODO
+# * increase performance
+# * export gem
+#++
+class Commander
+end
+```
+
+#### 2.2.10 Setting the Visibility
+Often we want to generate documentation only what can be used, leaving aside classes that are only an abstraction layer, for example. To set this kind of visibility, use the: nodoc:.
+
+```ruby
+# All commands should inherited from AbstractCommand, implementing
+# the AbstractCommand#run method.
+class Commander::AbstractCommand # :nodoc:
+  def run
+    raise AbstractMethod
+  end
+end
+```
+
+Imagine you have a namespace with several modules that should not appear in the documentation. You can set the formatting: nodoc: for each of these modules, or you can hide all namespace modules with the: nodoc: all.
+
+```ruby
+module Command # :nodoc: all
+  class AbstractMethod
+    def run
+    end
+  end
+
+  class AbstractOutput
+    def display
+    end
+  end
+end
+```
 
 ### 2.3 Comments Commons (Tags)
 Some comments are quite common during encoding and therefore will be treated as markup.
@@ -409,6 +632,7 @@ To block comments follow the example below:
 [part one]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#part-one-ruby-source-files
 [indentation]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#1-indentation
 [comments]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#2-comments
+[documentation comments]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#22-documentation-comments
 [statements]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#3-statements
 [instructions and structures]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#4-instructions-and-structures
 [white spaces]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#5-white-spaces
