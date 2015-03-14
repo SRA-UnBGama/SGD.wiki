@@ -13,7 +13,7 @@ This document contains rules and good programming practices in different types o
 
 ***
 # PART ONE: RUBY SOURCE FILES
-## 1. Indetation
+## 1. Indentation
 ### 1.1 Line Length
 Lines should not exceed **80 characters**, as above that the lines go untreated for many terminals and tools.
 
@@ -342,3 +342,49 @@ In any statement that I make use of binary operators, put a blank space on both 
 When calling methods, put a blank after opening parentheses and before closing it.
 
 The use of parentheses in expressions, put a blank after opening parentheses and before closing it.
+
+***
+# PART THREE: HTML SOURCE FILES
+## 1. Tags and Names
+The following rules must be followed in HTML code:
+* Elements names must be written using lower case.
+* Attribute names should be written using lower case.
+* Attribute values must be written using lower case.
+* Close all tags related to HTML elements.
+* Close all empty tags related to HTML elements.
+* Always use double quotes to specify the attribute values.
+
+## 2. Indentation and White Spaces
+### 2.1 Line Length
+When using an HTML editor is inconvenient a reading very long lines. For this line of code must be less than 80 characters.
+
+### 2.2 Indentation Size
+The indentation must consist of only **2 spaces**. Do not use TABS rather than spaces.
+
+### 2.3 Blank Lines
+Apply the following rules related to blank lines:
+
+* Use a blank line to separate very large logic blocks.
+* Use a blank line to separate elements except those that can be written on one line, such as the paragraph.
+
+### 2.4 White Space
+Apply the following rules related to blanks:
+
+* Keep a blank space around the equal sign.
+* Use a blank space between the backslash and the text.
+
+## 3. Comments
+### 3.1 Comments of a Single Line
+For comments using only a line follow the example below:
+
+```html
+<!-- This a comment of a single line. -->
+```
+
+### 3.2 Block Comment
+To block comments follow the example below:
+
+```html
+<!-- This is a block comment. 
+       Use this when a comment does not fit on one line. -->
+```
