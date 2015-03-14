@@ -627,6 +627,14 @@ To block comments follow the example below:
        Use this when a comment does not fit on one line. -->
 ```
 
+***
+# References
+* [Ruby Styleguide][ruby styleguide]
+* [The Unofficial Ruby][unofficial ruby]
+* [HTML Tutorial][html tutorial]
+* [bbatsov][bbatsov]
+* [RDoc][rdoc]
+
 [introduction]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#introduction
 [document organization]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#document-organization
 [part one]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#part-one-ruby-source-files
@@ -640,3 +648,9 @@ To block comments follow the example below:
 [tags and names]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#1-tags-and-names
 [indentation and white spaces]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#2-indentation-and-white-spaces
 [comments]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#3-comments
+
+[ruby styleguide]: https://github.com/styleguide/ruby
+[unofficial ruby]: http://www.caliban.org/ruby/rubyguide.shtml
+[html tutorial]: http://www.w3schools.com/html/
+[bbatsov]: https://github.com/bbatsov/ruby-style-guide
+[rdoc]: http://howtocode.com.br/ebooks/rdoc
