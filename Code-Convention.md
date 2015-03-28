@@ -647,7 +647,7 @@ To block comments follow the example below:
 [part three]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#part-three-html-source-files
 [tags and names]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#1-tags-and-names
 [indentation and white spaces]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#2-indentation-and-white-spaces
-[comments]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#3-comments
+[comments]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#2-comments
 
 [ruby styleguide]: https://github.com/styleguide/ruby
 [unofficial ruby]: http://www.caliban.org/ruby/rubyguide.shtml
