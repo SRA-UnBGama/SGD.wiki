@@ -1,17 +1,12 @@
 #Summary
 * [Introduction][introduction]
-* [Document Organization][document organization]
-* [Part One: Ruby Source Files][part one]
+* [Ruby Source Files][ruby files]
 * 1. [Indentation][indentation]
 * 2. [Comments][comments]
 * 2.2 [Documentation Comments][documentation comments]
 * 3. [Statements][statements]
 * 4. [Instructions and Structures][instructions and structures]
 * 5. [White Spaces][white spaces]
-* [Part Three: HTML Source Files][part three]
-* 1. [Tags and names][tags and names]
-* 2. [Indentation and White Spaces][indentation and white spaces]
-* 3. [Comments][comments]
 
 ***
 # Introduction
@@ -24,11 +19,7 @@ For the Convention to work all the people involved with the project should
 stick to the conventions proposals.
 
 ***
-# Document Organization
-This document contains rules and good programming practices in different types of source files, to the extent that Ruby On Rails makes use of a wide range of languages. To better keep the structure of the document more organized and simple as possible, in order to facilitate consultation, organized the contents as follows: the first part refers to the Ruby source files, the second part of said rules for files Rails source, while the third part concerns the HTML source files and, finally, the fourth part refers to CSS source files. At the end of the document follows a table containing the naming conventions.
-
-***
-# PART ONE: RUBY SOURCE FILES
+# RUBY SOURCE FILES
 ## 1. Indentation
 ### 1.1 Line Length
 Lines should not exceed **80 characters**, as above that the lines go untreated for many terminals and tools.
@@ -606,75 +597,23 @@ When calling methods, put a blank after opening parentheses and before closing i
 The use of parentheses in expressions, put a blank after opening parentheses and before closing it.
 
 ***
-# PART THREE: HTML SOURCE FILES
-## 1. Tags and Names
-The following rules must be followed in HTML code:
-* Elements names must be written using lower case.
-* Attribute names should be written using lower case.
-* Attribute values must be written using lower case.
-* Close all tags related to HTML elements.
-* Close all empty tags related to HTML elements.
-* Always use double quotes to specify the attribute values.
-
-## 2. Indentation and White Spaces
-### 2.1 Line Length
-When using an HTML editor is inconvenient a reading very long lines. For this line of code must be less than 80 characters.
-
-### 2.2 Indentation Size
-The indentation must consist of only **2 spaces**. Do not use TABS rather than spaces.
-
-### 2.3 Blank Lines
-Apply the following rules related to blank lines:
-
-* Use a blank line to separate very large logic blocks.
-* Use a blank line to separate elements except those that can be written on one line, such as the paragraph.
-
-### 2.4 White Space
-Apply the following rules related to blanks:
-
-* Keep a blank space around the equal sign.
-* Use a blank space between the backslash and the text.
-
-## 3. Comments
-### 3.1 Comments of a Single Line
-For comments using only a line follow the example below:
-
-```html
-<!-- This a comment of a single line. -->
-```
-
-### 3.2 Block Comment
-To block comments follow the example below:
-
-```html
-<!-- This is a block comment. 
-       Use this when a comment does not fit on one line. -->
-```
-
-***
 # References
 * [Ruby Styleguide][ruby styleguide]
 * [The Unofficial Ruby][unofficial ruby]
-* [HTML Tutorial][html tutorial]
 * [bbatsov][bbatsov]
 * [RDoc][rdoc]
 
 [introduction]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#introduction
 [document organization]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#document-organization
-[part one]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#part-one-ruby-source-files
+[ruby files]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#part-one-ruby-source-files
 [indentation]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#1-indentation
 [comments]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#2-comments
 [documentation comments]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#22-documentation-comments
 [statements]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#3-statements
 [instructions and structures]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#4-instructions-and-structures
 [white spaces]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#5-white-spaces
-[part three]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#part-three-html-source-files
-[tags and names]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#1-tags-and-names
-[indentation and white spaces]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#2-indentation-and-white-spaces
-[comments]: https://github.com/SRA-UnBGama/SGD/wiki/Code-Convention#2-comments
 
 [ruby styleguide]: https://github.com/styleguide/ruby
 [unofficial ruby]: http://www.caliban.org/ruby/rubyguide.shtml
-[html tutorial]: http://www.w3schools.com/html/
 [bbatsov]: https://github.com/bbatsov/ruby-style-guide
 [rdoc]: http://howtocode.com.br/ebooks/rdoc
