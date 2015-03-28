@@ -154,7 +154,31 @@ To make use of RDoc is only necessary to make a comment above the class or metho
 
 At the end of every documentation comment use a blank line in comment format.
 
-#### 2.2.2 Titles
+#### 2.2.2 Documentation Comment Standardization
+
+All documentation comment should follow the below standard:
+
+```ruby
+# [brief comment about the purpose of the method, class, or constant].
+#
+# * *Params*
+#   1. +first_param+: [brief description].
+#   2. +second_param+:[brief description].
+#   n. +nth+: [brief description].
+#
+# * *Return*:
+#   - +return+: [brief descrition].
+#
+# * *Raises*:
+#   1. +first_exception+: [brief description].
+#   2. +second_exception+:[brief description].
+#   n. +nth+: [brief description].
+#
+def method_name
+end
+```
+
+#### 2.2.3 Titles
 Titles can be written with `=` and can have various levels.
 
 ```ruby
@@ -174,7 +198,7 @@ class Commander
 end
 ```
 
-#### 2.2.3 Text styles
+#### 2.2.4 Text styles
 The text can have several tags like bold, italics and code texts. Below is the dialing.
 
 * To mark text as bold, use the dial with * TEXT * asterisks.
@@ -199,7 +223,7 @@ class Commander
 end
 ```
 
-#### 2.2.4 Lists
+#### 2.2.5 Lists
 You can create ordered lists.
 
 ```ruby
@@ -239,7 +263,7 @@ class Commander
 end
 ```
 
-#### 2.2.5 Hyperlinks
+#### 2.2.6 Hyperlinks
 Class names, source files, method names or characters preceded by hash are automatically linked.
 
 ```ruby
@@ -274,7 +298,7 @@ class Commander
 end
 ```
 
-#### 2.2.6 Separators
+#### 2.2.7 Separators
 To separate text blocks, use three or more sequential hyphens.
 
 ```ruby
@@ -288,7 +312,7 @@ class Commander
 end
 ```
 
-#### 2.2.7 Code Blocks
+#### 2.2.8 Code Blocks
 To create blocks of code, Indent the code with two spaces from the beginning of the comment.
 
 ```ruby
@@ -304,7 +328,7 @@ class Commander
 end
 ```
 
-#### 2.2.8 Sections
+#### 2.2.9 Sections
 To create a section, you must use the format: section: TITLE.
 
 ```ruby
@@ -321,7 +345,7 @@ To create a section, you must use the format: section: TITLE.
 #
 ```
 
-#### 2.2.9 Internal Comments
+#### 2.2.10 Internal Comments
 Every time the RDoc is a comment like # -, following passage does not appear in the documentation. To make comments to be regenerated, use # ++ or add a line break.
 
 ```ruby
@@ -341,7 +365,7 @@ class Commander
 end
 ```
 
-#### 2.2.10 Setting the Visibility
+#### 2.2.11 Setting the Visibility
 Often we want to generate documentation only what can be used, leaving aside classes that are only an abstraction layer, for example. To set this kind of visibility, use the: nodoc:.
 
 ```ruby
