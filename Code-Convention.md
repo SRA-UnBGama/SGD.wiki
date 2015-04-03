@@ -476,11 +476,11 @@ end
 
 It should be remembered that an instruction If using the default behavior, Else, is required.
 
-If the expression +If+ the condition exceeds the limit of 80 characters use, around the expression, parentheses and follow the basic rules break expressions, as shown below.
+If the expression `If` the condition exceeds the limit of 80 characters use, around the expression, parentheses and follow the basic rules break expressions, as shown below.
 
 ```ruby
 if( variable > 100 && other_variable != "It's a example" ||
-    another_variable == "It's make sense )
+    another_variable == "It's make sense" )
   # WRITE INSTRUCTIONS HERE.
 else
   # NOTHING TO DO
